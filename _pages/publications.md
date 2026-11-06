@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-Total citations = 2000; H-index = 25  [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57194289047)  
+Total citations = 2600; H-index = 28  [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57194289047)  
 
 
 2026
