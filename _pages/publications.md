@@ -13,7 +13,7 @@ Total citations = 2600; H-index = 28  [Scopus](https://www.scopus.com/authid/det
 [86] Ding, G., Liu, W., <strong>Zhang, X.</strong>, Fang, Y. (2027). "Global–Local Spatial–Spectral Context Modeling via Tree-structured Mamba and Hypergraph for Hyperspectral Image Classification". _IEEE Transactions on Geoscience and Remote Sensing_. [Link](https://xplorestaging.ieee.org/document/11816696)  
 [85] Cheng, H., Zeng, F., He, Y., Zhang, D., Sun, L., <strong>Zhang, X.</strong> (2027). "Does Export Trade Reduce Urban Land Green Use Efficiency? Evidence from Spatial Spillovers and Mechanisms in Chinese Cities". _Sustainable Futures_. [Link](https://www.sciencedirect.com/journal/sustainable-futures)  
 [84] Ranagalage, M., Dissanayake, H., Guchhait, S., Mishra, M., Jayarathne, M., <strong>Zhang, X.</strong>, Dissanayake, D., Simwanda, M., Murayama, Y. (2027). "Global evolution of urban heat island research from 1984 to 2025: Knowledge structure, evidence synthesis, and future directions". _Next Sustainability_, 8. [Link](https://www.sciencedirect.com/science/article/pii/S2949823626003405#keys0005)  
-[83] Ding, G., Yang, K., <strong>Zhang, X.</strong>, Sun, L., Qiu, H. (2027). "GLGNet: Hypergraph-based Local-Global Spectral-Spatial Fusion Model for Hyperspectral Image Classification". _Optics & Laser Technology_. [Link](https://www.sciencedirect.com/journal/optics-and-laser-technology)  
+[83] Ding, G., Yang, K., <strong>Zhang, X.</strong>, Sun, L., Qiu, H. (2027). "GLGNet: Hypergraph-based Local-Global Spectral-Spatial Fusion Model for Hyperspectral Image Classification". _Optics & Laser Technology_. [Link](https://www.sciencedirect.com/science/article/abs/pii/S0030399226025107)  
 
 2026
 =====
